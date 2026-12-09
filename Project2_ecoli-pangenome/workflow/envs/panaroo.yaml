@@ -1,0 +1,6 @@
+name: panaroo
+channels: [conda-forge, bioconda]
+dependencies:
+  - panaroo
+  - mafft
+  - cd-hit

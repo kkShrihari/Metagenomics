@@ -1,0 +1,15 @@
+# Proj2: open pangenome of 30 E. coli genomes
+accessions: config/accessions.txt      # one RefSeq assembly accession per line (GCF_...)
+genome_dir: data/genomes               # <accession>.fna
+threads: 4
+prokka_threads: 4
+panaroo:
+  clean_mode: strict
+  core_threshold: 0.95
+  aligner: mafft
+iqtree:
+  model: GTR+G
+  bootstrap: 1000
+  mem: 6G
+mlst_scheme: ecoli_achtman_4
+ani_min_same_species: 95.0             # skani ANI >= 95 -> same species

@@ -1,0 +1,4 @@
+pairs	435
+min_ANI	96.35
+cutoff	95.0
+PASS: all genomes are one species

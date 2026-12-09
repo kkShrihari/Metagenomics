@@ -1,0 +1,4 @@
+name: skani
+channels: [conda-forge, bioconda]
+dependencies:
+  - skani

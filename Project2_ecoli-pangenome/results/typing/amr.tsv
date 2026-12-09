@@ -1,0 +1,132 @@
+#FILE	SEQUENCE	START	END	STRAND	GENE	COVERAGE	COVERAGE_MAP	GAPS	%COVERAGE	%IDENTITY	DATABASE	ACCESSION	PRODUCT	RESISTANCE
+genome/GCF_000599685.1.fna	NZ_CP007393.1	366159	367292	-	blaEC-19	1-1134/1134	===============	0/0	100.00	97.53	ncbi	NG_049084.1	extended-spectrum class C beta-lactamase EC-19	CEPHALOSPORIN
+genome/GCF_000599705.1.fna	NZ_CP007394.1	369749	370882	-	blaEC-19	1-1134/1134	===============	0/0	100.00	97.53	ncbi	NG_049084.1	extended-spectrum class C beta-lactamase EC-19	CEPHALOSPORIN
+genome/GCF_000801165.1.fna	NZ_CP009104.1	519683	520816	-	blaEC-18	1-1134/1134	===============	0/0	100.00	98.15	ncbi	NG_049083.1	extended-spectrum class C beta-lactamase EC-18	CEPHALOSPORIN
+genome/GCF_000830035.1.fna	NZ_CP010585.1	4283445	4284578	-	blaEC-15	1-1134/1134	===============	0/0	100.00	98.59	ncbi	NG_049081.1	extended-spectrum class C beta-lactamase EC-15	CEPHALOSPORIN
+genome/GCF_000952955.1.fna	NZ_LM995446.1	4321003	4322136	-	blaEC-19	1-1134/1134	===============	0/0	100.00	97.97	ncbi	NG_049084.1	extended-spectrum class C beta-lactamase EC-19	CEPHALOSPORIN
+genome/GCF_001021595.1.fna	NZ_CP007275.1	3767594	3768727	-	blaEC-19	1-1134/1134	===============	0/0	100.00	99.12	ncbi	NG_049084.1	extended-spectrum class C beta-lactamase EC-19	CEPHALOSPORIN
+genome/GCF_001485455.1.fna	NZ_CP008697.1	324197	325072	-	blaCTX-M-14	1-876/876	===============	0/0	100.00	100.00	ncbi	NG_048929.1	extended-spectrum class A beta-lactamase CTX-M-14	CEPHALOSPORIN
+genome/GCF_001485455.1.fna	NZ_CP008697.1	496748	497623	-	blaCTX-M-14	1-876/876	===============	0/0	100.00	100.00	ncbi	NG_048929.1	extended-spectrum class A beta-lactamase CTX-M-14	CEPHALOSPORIN
+genome/GCF_001485455.1.fna	NZ_CP008697.1	515794	516927	-	blaEC-19	1-1134/1134	===============	0/0	100.00	99.91	ncbi	NG_049084.1	extended-spectrum class C beta-lactamase EC-19	CEPHALOSPORIN
+genome/GCF_001485455.1.fna	NZ_CP008715.1	76640	77501	-	blaTEM-1	1-861/861	========/======	1/1	100.00	99.88	ncbi	NG_050145.1	broad-spectrum class A beta-lactamase TEM-1	BETA-LACTAM
+genome/GCF_001485455.1.fna	NZ_CP008715.1	80172	80645	+	dfrA17	1-474/474	===============	0/0	100.00	99.79	ncbi	NG_047709.1	trimethoprim-resistant dihydrofolate reductase DfrA17	TRIMETHOPRIM
+genome/GCF_001485455.1.fna	NZ_CP008715.1	80776	81564	+	aadA5	1-789/789	===============	0/0	100.00	100.00	ncbi	NG_047357.1	ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA5	STREPTOMYCIN
+genome/GCF_001485455.1.fna	NZ_CP008715.1	82111	82950	+	sul1	1-840/840	===============	0/0	100.00	100.00	ncbi	NG_048082.1	sulfonamide-resistant dihydropteroate synthase Sul1	SULFONAMIDE
+genome/GCF_001485455.1.fna	NZ_CP008715.1	87025	88263	-	mrx(A)	1-1239/1239	===============	0/0	100.00	100.00	ncbi	NG_245863.1	phosphorylated macrolide efflux MFS transporter Mrx(A)	AZITHROMYCIN;ERYTHROMYCIN;SPIRAMYCIN;TELITHROMYCIN
+genome/GCF_001485455.1.fna	NZ_CP008715.1	88244	89165	-	mph(A)	1-921/921	========/======	1/1	100.00	99.67	ncbi	NG_047986.1	Mph(A) family macrolide 2'-phosphotransferase	AZITHROMYCIN;ERYTHROMYCIN;SPIRAMYCIN;TELITHROMYCIN
+genome/GCF_001485455.1.fna	NZ_CP008715.1	92038	93243	+	tet(B)	1-1206/1206	===============	0/0	100.00	100.00	ncbi	NG_048163.1	tetracycline efflux MFS transporter Tet(B)	TETRACYCLINE
+genome/GCF_001513615.1.fna	NZ_CP013831.1	4761165	4762298	-	blaEC-19	1-1134/1134	===============	0/0	100.00	99.12	ncbi	NG_049084.1	extended-spectrum class C beta-lactamase EC-19	CEPHALOSPORIN
+genome/GCF_001513615.1.fna	NZ_CP013832.1	13360	14199	-	sul1	1-840/840	===============	0/0	100.00	99.88	ncbi	NG_048082.1	sulfonamide-resistant dihydropteroate synthase Sul1	SULFONAMIDE
+genome/GCF_001513615.1.fna	NZ_CP013832.1	14746	15534	-	aadA5	1-789/789	===============	0/0	100.00	100.00	ncbi	NG_047357.1	ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA5	STREPTOMYCIN
+genome/GCF_001513615.1.fna	NZ_CP013832.1	15665	16138	-	dfrA17	1-474/474	===============	0/0	100.00	99.79	ncbi	NG_047709.1	trimethoprim-resistant dihydrofolate reductase DfrA17	TRIMETHOPRIM
+genome/GCF_001513615.1.fna	NZ_CP013832.1	76064	76924	+	blaTEM-1	1-861/861	===============	0/0	100.00	100.00	ncbi	NG_050145.1	broad-spectrum class A beta-lactamase TEM-1	BETA-LACTAM
+genome/GCF_001612495.1.fna	NZ_CP015023.1	3277931	3279064	-	blaEC-15	1-1134/1134	===============	0/0	100.00	98.06	ncbi	NG_049081.1	extended-spectrum class C beta-lactamase EC-15	CEPHALOSPORIN
+genome/GCF_001618365.1.fna	NZ_CP015076.1	4212987	4214120	-	blaEC-19	1-1134/1134	===============	0/0	100.00	99.12	ncbi	NG_049084.1	extended-spectrum class C beta-lactamase EC-19	CEPHALOSPORIN
+genome/GCF_001618365.1.fna	NZ_CP015077.1	78556	79416	+	blaTEM-1	1-861/861	===============	0/0	100.00	100.00	ncbi	NG_050145.1	broad-spectrum class A beta-lactamase TEM-1	BETA-LACTAM
+genome/GCF_001618365.1.fna	NZ_CP015077.1	82633	83448	+	sul2	1-816/816	===============	0/0	100.00	99.88	ncbi	NG_048118.1	sulfonamide-resistant dihydropteroate synthase Sul2	SULFONAMIDE
+genome/GCF_001618365.1.fna	NZ_CP015077.1	83510	84312	+	aph(3'')-Ib	2-804/804	===============	0/0	99.88	99.88	ncbi	NG_047413.1	aminoglycoside O-phosphotransferase APH(3'')-Ib	STREPTOMYCIN
+genome/GCF_001618365.1.fna	NZ_CP015077.1	84312	85148	+	aph(6)-Id	1-837/837	===============	0/0	100.00	100.00	ncbi	NG_047464.1	aminoglycoside O-phosphotransferase APH(6)-Id	STREPTOMYCIN
+genome/GCF_001618365.1.fna	NZ_CP015078.1	438	1277	+	sul1	1-840/840	===============	0/0	100.00	100.00	ncbi	NG_048082.1	sulfonamide-resistant dihydropteroate synthase Sul1	SULFONAMIDE
+genome/GCF_001618365.1.fna	NZ_CP015078.1	6446	7306	-	blaTEM-150	1-861/861	===============	0/0	100.00	99.88	ncbi	NG_050194.1	class A beta-lactamase TEM-150	BETA-LACTAM
+genome/GCF_001618365.1.fna	NZ_CP015078.1	8006	8830	-	blaOXA-9	1-825/825	===============	0/0	100.00	100.00	ncbi	NG_049830.1	oxacillin-hydrolyzing class D beta-lactamase OXA-9	BETA-LACTAM
+genome/GCF_001618365.1.fna	NZ_CP015078.1	8890	9678	-	aadA1	1-789/789	===============	0/0	100.00	100.00	ncbi	NG_047327.1	ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA1	STREPTOMYCIN
+genome/GCF_001618365.1.fna	NZ_CP015078.1	9748	10302	-	aac(6')-Ib-cr7	1-555/555	===============	0/0	100.00	100.00	ncbi	NG_052086.1	fluoroquinolone-acetylating aminoglycoside 6'-N-acetyltransferase AAC(6')-Ib-cr7	AMIKACIN;KANAMYCIN;QUINOLONE;TOBRAMYCIN
+genome/GCF_001618365.1.fna	NZ_CP015078.1	16965	17750	+	blaOXA-163	1-786/786	===============	0/0	100.00	100.00	ncbi	NG_049462.1	OXA-48 family extended-spectrum class D beta-lactamase OXA-163	CEPHALOSPORIN
+genome/GCF_001618365.1.fna	NZ_CP015078.1	61789	62262	+	dfrA16	1-474/474	===============	0/0	100.00	100.00	ncbi	NG_047706.1	trimethoprim-resistant dihydrofolate reductase DfrA16	TRIMETHOPRIM
+genome/GCF_001618365.1.fna	NZ_CP015078.1	62807	63646	+	sul1	1-840/840	===============	0/0	100.00	100.00	ncbi	NG_048082.1	sulfonamide-resistant dihydropteroate synthase Sul1	SULFONAMIDE
+genome/GCF_001618365.1.fna	NZ_CP015078.1	69920	70564	-	qnrB50	1-645/645	===============	0/0	100.00	99.07	ncbi	NG_050514.1	quinolone resistance pentapeptide repeat protein QnrB50	QUINOLONE
+genome/GCF_001644745.1.fna	NZ_CP015241.1	2138987	2139460	+	dfrA1	1-474/474	===============	0/0	100.00	100.00	ncbi	NG_047676.1	trimethoprim-resistant dihydrofolate reductase DfrA1	TRIMETHOPRIM
+genome/GCF_001644745.1.fna	NZ_CP015241.1	2139555	2140079	+	sat2_fam	1-525/525	===============	0/0	100.00	100.00	ncbi	NG_048068.1	streptothricin N-acetyltransferase Sat2	STREPTOTHRICIN
+genome/GCF_001644745.1.fna	NZ_CP015241.1	2140137	2140925	+	aadA1	1-789/789	===============	0/0	100.00	100.00	ncbi	NG_047327.1	ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA1	STREPTOMYCIN
+genome/GCF_001644745.1.fna	NZ_CP015241.1	2702447	2703580	-	blaEC-15	1-1134/1134	===============	0/0	100.00	97.97	ncbi	NG_049081.1	extended-spectrum class C beta-lactamase EC-15	CEPHALOSPORIN
+genome/GCF_001645235.2.fna	NZ_CP024479.1	2664046	2665179	+	blaEC-18	1-1134/1134	===============	0/0	100.00	99.21	ncbi	NG_049083.1	extended-spectrum class C beta-lactamase EC-18	CEPHALOSPORIN
+genome/GCF_001677515.1.fna	NZ_CP013662.1	4892730	4893863	-	blaEC-19	1-1134/1134	===============	0/0	100.00	97.88	ncbi	NG_049084.1	extended-spectrum class C beta-lactamase EC-19	CEPHALOSPORIN
+genome/GCF_001721225.1.fna	NZ_CP014583.1	2113909	2114331	+	fosA7.5	1-423/423	===============	0/0	100.00	100.00	ncbi	NG_067231.1	fosfomycin resistance glutathione transferase FosA7.5	FOSFOMYCIN
+genome/GCF_001721225.1.fna	NZ_CP014583.1	2347284	2348417	+	blaEC-18	1-1134/1134	===============	0/0	100.00	99.21	ncbi	NG_049083.1	extended-spectrum class C beta-lactamase EC-18	CEPHALOSPORIN
+genome/GCF_001721525.1.fna	NZ_CP015834.1	4861392	4862525	-	blaEC-19	1-1134/1134	===============	0/0	100.00	99.91	ncbi	NG_049084.1	extended-spectrum class C beta-lactamase EC-19	CEPHALOSPORIN
+genome/GCF_001721525.1.fna	NZ_CP015835.1	56970	58115	+	blaCMY-6	1-1146/1146	===============	0/0	100.00	100.00	ncbi	NG_048855.1	extended-spectrum class C beta-lactamase CMY-6	CEPHALOSPORIN
+genome/GCF_001721525.1.fna	NZ_CP015835.1	99934	100512	+	aac(6')-Ib11	1-570/570	========/======	1/9	100.00	97.75	ncbi	NG_048578.1	aminoglycoside N-acetyltransferase AAC(6')-Ib11	AMIKACIN;GENTAMICIN;KANAMYCIN;TOBRAMYCIN
+genome/GCF_001721525.1.fna	NZ_CP015835.1	101022	101861	+	sul1	1-840/840	===============	0/0	100.00	100.00	ncbi	NG_048082.1	sulfonamide-resistant dihydropteroate synthase Sul1	SULFONAMIDE
+genome/GCF_001721525.1.fna	NZ_CP015835.1	104875	105720	-	rmtC	1-846/846	===============	0/0	100.00	100.00	ncbi	NG_048060.1	RmtC family 16S rRNA (guanine(1405)-N(7))-methyltransferase	AMINOGLYCOSIDE
+genome/GCF_001721525.1.fna	NZ_CP015835.1	106936	107748	+	blaNDM-1	1-813/813	===============	0/0	100.00	100.00	ncbi	NG_049326.1	subclass B1 metallo-beta-lactamase NDM-1	CARBAPENEM
+genome/GCF_001721525.1.fna	NZ_CP015835.1	107752	108117	+	ble-MBL	1-366/366	===============	0/0	100.00	100.00	ncbi	NG_047559.1	bleomycin binding protein Ble-MBL	BLEOMYCIN
+genome/GCF_001721525.1.fna	NZ_CP015836.1	36131	37336	+	tet(B)	1-1206/1206	===============	0/0	100.00	100.00	ncbi	NG_048163.1	tetracycline efflux MFS transporter Tet(B)	TETRACYCLINE
+genome/GCF_001721525.1.fna	NZ_CP015836.1	76931	77791	-	blaTEM-1	1-861/861	===============	0/0	100.00	100.00	ncbi	NG_050145.1	broad-spectrum class A beta-lactamase TEM-1	BETA-LACTAM
+genome/GCF_001721525.1.fna	NZ_CP015836.1	80613	81488	+	blaCTX-M-15	1-876/876	===============	0/0	100.00	100.00	ncbi	NG_048935.1	extended-spectrum class A beta-lactamase CTX-M-15	CEPHALOSPORIN
+genome/GCF_001721525.1.fna	NZ_CP015836.1	89558	90295	-	erm(B)	1-738/738	===============	0/0	100.00	99.86	ncbi	NG_047804.1	23S rRNA (adenine(2058)-N(6))-methyltransferase Erm(B)	CLINDAMYCIN;ERYTHROMYCIN;STREPTOGRAMIN_B
+genome/GCF_001721525.1.fna	NZ_CP015836.1	91477	92398	+	mph(A)	1-921/921	========/======	1/1	100.00	99.67	ncbi	NG_047986.1	Mph(A) family macrolide 2'-phosphotransferase	AZITHROMYCIN;ERYTHROMYCIN;SPIRAMYCIN;TELITHROMYCIN
+genome/GCF_001721525.1.fna	NZ_CP015836.1	92379	93617	+	mrx(A)	1-1239/1239	===============	0/0	100.00	100.00	ncbi	NG_245863.1	phosphorylated macrolide efflux MFS transporter Mrx(A)	AZITHROMYCIN;ERYTHROMYCIN;SPIRAMYCIN;TELITHROMYCIN
+genome/GCF_001721525.1.fna	NZ_CP015836.1	99020	99859	-	sul1	1-840/840	===============	0/0	100.00	100.00	ncbi	NG_048082.1	sulfonamide-resistant dihydropteroate synthase Sul1	SULFONAMIDE
+genome/GCF_001721525.1.fna	NZ_CP015836.1	100406	101194	-	aadA5	1-789/789	===============	0/0	100.00	100.00	ncbi	NG_047357.1	ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA5	STREPTOMYCIN
+genome/GCF_001721525.1.fna	NZ_CP015836.1	101325	101798	-	dfrA17	1-474/474	===============	0/0	100.00	99.79	ncbi	NG_047709.1	trimethoprim-resistant dihydrofolate reductase DfrA17	TRIMETHOPRIM
+genome/GCF_001721525.1.fna	NZ_CP015838.1	8124	9268	+	blaCMY-42	1-1146/1146	========/======	1/1	99.91	99.91	ncbi	NG_048837.1	extended-spectrum class C beta-lactamase CMY-42	CEPHALOSPORIN
+genome/GCF_001886555.1.fna	NZ_CP018115.1	447555	448430	-	blaCTX-M-15	1-876/876	===============	0/0	100.00	100.00	ncbi	NG_048935.1	extended-spectrum class A beta-lactamase CTX-M-15	CEPHALOSPORIN
+genome/GCF_001886555.1.fna	NZ_CP018115.1	4557323	4558456	-	blaEC-15	1-1134/1134	===============	0/0	100.00	98.50	ncbi	NG_049081.1	extended-spectrum class C beta-lactamase EC-15	CEPHALOSPORIN
+genome/GCF_001886555.1.fna	NZ_CP018116.1	6419	7279	+	blaTEM-1	1-861/861	===============	0/0	100.00	99.88	ncbi	NG_050145.1	broad-spectrum class A beta-lactamase TEM-1	BETA-LACTAM
+genome/GCF_001886555.1.fna	NZ_CP018116.1	9916	11115	-	tet(A)	1-1200/1200	===============	0/0	100.00	100.00	ncbi	NG_048154.1	tetracycline efflux MFS transporter Tet(A)	TETRACYCLINE
+genome/GCF_001886555.1.fna	NZ_CP018116.1	18119	19024	-	erm(42)	1-906/906	===============	0/0	100.00	99.78	ncbi	NG_047785.1	23S rRNA (adenine(2058)-N(6))-methyltransferase Erm(42)	CLINDAMYCIN;ERYTHROMYCIN
+genome/GCF_001886555.1.fna	NZ_CP018116.1	22099	23313	+	floR	1-1215/1215	===============	0/0	100.00	99.83	ncbi	NG_047869.1	chloramphenicol/florfenicol efflux MFS transporter FloR	CHLORAMPHENICOL;FLORFENICOL
+genome/GCF_001886555.1.fna	NZ_CP018117.1	18279	19070	+	sul3	1-792/792	===============	0/0	100.00	100.00	ncbi	NG_048120.1	sulfonamide-resistant dihydropteroate synthase Sul3	SULFONAMIDE
+genome/GCF_001886555.1.fna	NZ_CP018117.1	20752	21543	-	aadA1	1-792/792	===============	0/0	100.00	99.75	ncbi	NG_047325.1	ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA1	STREPTOMYCIN
+genome/GCF_001886555.1.fna	NZ_CP018117.1	21636	22895	-	cmlA1	1-1260/1260	===============	0/0	100.00	99.92	ncbi	NG_047648.1	chloramphenicol efflux MFS transporter CmlA1	CHLORAMPHENICOL
+genome/GCF_001886555.1.fna	NZ_CP018117.1	23157	23948	-	aadA2	1-792/792	===============	0/0	100.00	100.00	ncbi	NG_051846.1	ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA2	STREPTOMYCIN
+genome/GCF_001886555.1.fna	NZ_CP018117.1	24066	24932	-	blaCARB-2	1-867/867	===============	0/0	100.00	100.00	ncbi	NG_048722.1	PSE family carbenicillin-hydrolyzing class A beta-lactamase CARB-2	BETA-LACTAM
+genome/GCF_001886555.1.fna	NZ_CP018117.1	25097	25570	-	dfrA16	1-474/474	===============	0/0	100.00	100.00	ncbi	NG_047706.1	trimethoprim-resistant dihydrofolate reductase DfrA16	TRIMETHOPRIM
+genome/GCF_001886555.1.fna	NZ_CP018117.1	29416	30615	+	tet(A)	1-1200/1200	===============	0/0	100.00	99.92	ncbi	NG_048154.1	tetracycline efflux MFS transporter Tet(A)	TETRACYCLINE
+genome/GCF_001886555.1.fna	NZ_CP018118.1	21576	23201	+	mcr-1.1	1-1626/1626	===============	0/0	100.00	100.00	ncbi	NG_050417.1	phosphoethanolamine--lipid A transferase MCR-1.1	COLISTIN
+genome/GCF_001886555.1.fna	NZ_CP018120.1	3021	3836	-	aph(3')-Ia	1-816/816	===============	0/0	100.00	100.00	ncbi	NG_047441.1	aminoglycoside O-phosphotransferase APH(3')-Ia	KANAMYCIN
+genome/GCF_001888075.1.fna	NZ_CP017844.1	731461	732594	+	blaEC-15	1-1134/1134	===============	0/0	100.00	98.59	ncbi	NG_049081.1	extended-spectrum class C beta-lactamase EC-15	CEPHALOSPORIN
+genome/GCF_001890225.1.fna	NZ_CP018239.1	5207934	5209067	-	blaEC-15	1-1134/1134	===============	0/0	100.00	98.06	ncbi	NG_049081.1	extended-spectrum class C beta-lactamase EC-15	CEPHALOSPORIN
+genome/GCF_001890305.1.fna	NZ_CP018247.1	5102927	5104060	-	blaEC-15	1-1134/1134	===============	0/0	100.00	98.06	ncbi	NG_049081.1	extended-spectrum class C beta-lactamase EC-15	CEPHALOSPORIN
+genome/GCF_001900315.1.fna	NZ_CP010121.1	4781702	4782835	+	blaEC-19	1-1134/1134	===============	0/0	100.00	97.18	ncbi	NG_049084.1	extended-spectrum class C beta-lactamase EC-19	CEPHALOSPORIN
+genome/GCF_001900395.1.fna	NZ_CP010151.1	3559207	3560340	+	blaEC-19	1-1134/1134	===============	0/0	100.00	99.47	ncbi	NG_049084.1	extended-spectrum class C beta-lactamase EC-19	CEPHALOSPORIN
+genome/GCF_001900455.1.fna	NZ_CP010171.1	2410907	2412040	+	blaEC-15	1-1134/1134	===============	0/0	100.00	98.59	ncbi	NG_049081.1	extended-spectrum class C beta-lactamase EC-15	CEPHALOSPORIN
+genome/GCF_001900515.1.fna	NZ_CP010119.1	1122147	1123280	+	blaEC-18	1-1134/1134	===============	0/0	100.00	99.21	ncbi	NG_049083.1	extended-spectrum class C beta-lactamase EC-18	CEPHALOSPORIN
+genome/GCF_001900555.1.fna	NZ_CP010125.1	166110	167243	-	blaEC-18	1-1134/1134	===============	0/0	100.00	99.21	ncbi	NG_049083.1	extended-spectrum class C beta-lactamase EC-18	CEPHALOSPORIN
+genome/GCF_001900655.1.fna	NZ_CP010143.1	164264	165397	-	blaEC-19	1-1134/1134	===============	0/0	100.00	97.88	ncbi	NG_049084.1	extended-spectrum class C beta-lactamase EC-19	CEPHALOSPORIN
+genome/GCF_001900655.1.fna	NZ_CP010143.1	4641206	4642420	-	floR	1-1215/1215	===============	0/0	100.00	99.83	ncbi	NG_047869.1	chloramphenicol/florfenicol efflux MFS transporter FloR	CHLORAMPHENICOL;FLORFENICOL
+genome/GCF_001900655.1.fna	NZ_CP010143.1	4673454	4674269	+	aph(3')-Ia	1-816/816	===============	0/0	100.00	100.00	ncbi	NG_056047.1	aminoglycoside O-phosphotransferase APH(3')-Ia	KANAMYCIN
+genome/GCF_001900655.1.fna	NZ_CP010143.1	4677282	4677938	-	qnrS2	1-657/657	===============	0/0	100.00	100.00	ncbi	NG_050544.1	quinolone resistance pentapeptide repeat protein QnrS2	QUINOLONE
+genome/GCF_001900655.1.fna	NZ_CP010143.1	4710046	4710837	+	sul3	1-792/792	===============	0/0	100.00	100.00	ncbi	NG_048120.1	sulfonamide-resistant dihydropteroate synthase Sul3	SULFONAMIDE
+genome/GCF_001900655.1.fna	NZ_CP010143.1	4712519	4713310	-	aadA1	1-792/792	===============	0/0	100.00	99.87	ncbi	NG_047325.1	ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA1	STREPTOMYCIN
+genome/GCF_001900655.1.fna	NZ_CP010143.1	4713403	4714662	-	cmlA1	1-1260/1260	===============	0/0	100.00	99.92	ncbi	NG_047648.1	chloramphenicol efflux MFS transporter CmlA1	CHLORAMPHENICOL
+genome/GCF_001900655.1.fna	NZ_CP010143.1	4714924	4715715	-	aadA2	1-792/792	===============	0/0	100.00	99.87	ncbi	NG_047343.1	ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA2	STREPTOMYCIN
+genome/GCF_001900655.1.fna	NZ_CP010143.1	4716123	4716620	-	dfrA12	1-498/498	===============	0/0	100.00	100.00	ncbi	NG_047689.1	trimethoprim-resistant dihydrofolate reductase DfrA12	TRIMETHOPRIM
+genome/GCF_001900655.1.fna	NZ_CP010143.1	4743993	4745198	-	tet(B)	1-1206/1206	===============	0/0	100.00	100.00	ncbi	NG_048163.1	tetracycline efflux MFS transporter Tet(B)	TETRACYCLINE
+genome/GCF_001900655.1.fna	NZ_CP010143.1	4757460	4758665	-	tet(B)	1-1206/1206	===============	0/0	100.00	100.00	ncbi	NG_048163.1	tetracycline efflux MFS transporter Tet(B)	TETRACYCLINE
+genome/GCF_001900655.1.fna	NZ_CP010143.1	4768536	4769396	-	blaTEM-1	1-861/861	===============	0/0	100.00	100.00	ncbi	NG_050145.1	broad-spectrum class A beta-lactamase TEM-1	BETA-LACTAM
+genome/GCF_001900715.1.fna	NZ_CP010152.1	336781	337914	-	blaEC-19	1-1134/1134	===============	0/0	100.00	97.88	ncbi	NG_049084.1	extended-spectrum class C beta-lactamase EC-19	CEPHALOSPORIN
+genome/GCF_001900715.1.fna	NZ_CP010154.1	31056	31847	+	sul3	1-792/792	===============	0/0	100.00	100.00	ncbi	NG_048120.1	sulfonamide-resistant dihydropteroate synthase Sul3	SULFONAMIDE
+genome/GCF_001900715.1.fna	NZ_CP010154.1	33529	34320	-	aadA1	1-792/792	===============	0/0	100.00	97.22	ncbi	NG_047325.1	ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA1	STREPTOMYCIN
+genome/GCF_001900715.1.fna	NZ_CP010154.1	34413	35672	-	cmlA1	1-1260/1260	===============	0/0	100.00	99.92	ncbi	NG_047648.1	chloramphenicol efflux MFS transporter CmlA1	CHLORAMPHENICOL
+genome/GCF_001900715.1.fna	NZ_CP010154.1	35934	36725	-	aadA2	1-792/792	===============	0/0	100.00	99.50	ncbi	NG_047343.1	ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA2	STREPTOMYCIN
+genome/GCF_001900715.1.fna	NZ_CP010154.1	37133	37630	-	dfrA12	1-498/498	===============	0/0	100.00	100.00	ncbi	NG_047689.1	trimethoprim-resistant dihydrofolate reductase DfrA12	TRIMETHOPRIM
+genome/GCF_001900715.1.fna	NZ_CP010154.1	63627	64832	-	tet(B)	1-1206/1206	===============	0/0	100.00	100.00	ncbi	NG_048163.1	tetracycline efflux MFS transporter Tet(B)	TETRACYCLINE
+genome/GCF_001900715.1.fna	NZ_CP010154.1	73812	74672	-	blaTEM-1	1-861/861	===============	0/0	100.00	100.00	ncbi	NG_050145.1	broad-spectrum class A beta-lactamase TEM-1	BETA-LACTAM
+genome/GCF_001900715.1.fna	NZ_CP010155.1	3063	4277	+	floR	1-1215/1215	===============	0/0	100.00	99.83	ncbi	NG_047869.1	chloramphenicol/florfenicol efflux MFS transporter FloR	CHLORAMPHENICOL;FLORFENICOL
+genome/GCF_001900715.1.fna	NZ_CP010155.1	33873	34688	+	aph(3')-Ia	1-816/816	===============	0/0	100.00	100.00	ncbi	NG_056047.1	aminoglycoside O-phosphotransferase APH(3')-Ia	KANAMYCIN
+genome/GCF_001900715.1.fna	NZ_CP010155.1	37699	38355	-	qnrS2	1-657/657	===============	0/0	100.00	100.00	ncbi	NG_050544.1	quinolone resistance pentapeptide repeat protein QnrS2	QUINOLONE
+genome/GCF_001900735.1.fna	NZ_CP010157.1	884197	885012	+	sul2	1-816/816	===============	0/0	100.00	100.00	ncbi	NG_051852.1	sulfonamide-resistant dihydropteroate synthase Sul2	SULFONAMIDE
+genome/GCF_001900735.1.fna	NZ_CP010157.1	890200	891405	-	tet(B)	1-1206/1206	===============	0/0	100.00	100.00	ncbi	NG_048163.1	tetracycline efflux MFS transporter Tet(B)	TETRACYCLINE
+genome/GCF_001900735.1.fna	NZ_CP010157.1	4311851	4312984	+	blaEC-19	1-1134/1134	===============	0/0	100.00	96.65	ncbi	NG_049084.1	extended-spectrum class C beta-lactamase EC-19	CEPHALOSPORIN
+genome/GCF_001900775.1.fna	NZ_CP010160.1	35956	37155	-	tet(A)	1-1200/1200	===============	0/0	100.00	100.00	ncbi	NG_048154.1	tetracycline efflux MFS transporter Tet(A)	TETRACYCLINE
+genome/GCF_001900775.1.fna	NZ_CP010160.1	2860276	2861409	-	blaEC-15	1-1134/1134	===============	0/0	100.00	98.59	ncbi	NG_049081.1	extended-spectrum class C beta-lactamase EC-15	CEPHALOSPORIN
+genome/GCF_001901085.1.fna	NZ_CP010191.1	1015033	1016166	+	blaEC-18	1-1134/1134	===============	0/0	100.00	98.06	ncbi	NG_049083.1	extended-spectrum class C beta-lactamase EC-18	CEPHALOSPORIN
+genome/GCF_002165095.2.fna	NZ_CP032888.1	12259	13473	-	floR	1-1215/1215	===============	0/0	100.00	99.83	ncbi	NG_047869.1	chloramphenicol/florfenicol efflux MFS transporter FloR	CHLORAMPHENICOL;FLORFENICOL
+genome/GCF_002165095.2.fna	NZ_CP032888.1	18761	19315	+	aac(6')-Ib-D181Y	1-555/555	===============	0/0	100.00	99.82	ncbi	NG_067946.1	AAC(6')-Ib family aminoglycoside 6'-N-acetyltransferase	AMIKACIN;KANAMYCIN;TOBRAMYCIN
+genome/GCF_002165095.2.fna	NZ_CP032888.1	19412	19864	+	arr-3	1-453/453	===============	0/0	100.00	100.00	ncbi	NG_048581.1	NAD(+)--rifampin ADP-ribosyltransferase Arr-3	RIFAMYCIN
+genome/GCF_002165095.2.fna	NZ_CP032888.1	19997	20470	+	dfrA27	1-474/474	===============	0/0	100.00	100.00	ncbi	NG_047723.1	trimethoprim-resistant dihydrofolate reductase DfrA27	TRIMETHOPRIM
+genome/GCF_002165095.2.fna	NZ_CP032888.1	20651	21496	+	aadA16	1-846/846	===============	0/0	100.00	100.00	ncbi	NG_047339.1	ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA16	STREPTOMYCIN
+genome/GCF_002165095.2.fna	NZ_CP032888.1	21954	22793	+	sul1	1-840/840	===============	0/0	100.00	100.00	ncbi	NG_048082.1	sulfonamide-resistant dihydropteroate synthase Sul1	SULFONAMIDE
+genome/GCF_002165095.2.fna	NZ_CP032888.1	25066	25941	+	blaCTX-M-9	1-876/876	===============	0/0	100.00	99.89	ncbi	NG_049043.1	extended-spectrum class A beta-lactamase CTX-M-9	CEPHALOSPORIN
+genome/GCF_002165095.2.fna	NZ_CP032889.1	13978	14343	-	ble-MBL	1-366/366	===============	0/0	100.00	100.00	ncbi	NG_047559.1	bleomycin binding protein Ble-MBL	BLEOMYCIN
+genome/GCF_002165095.2.fna	NZ_CP032889.1	14347	15159	-	blaNDM-5	1-813/813	===============	0/0	100.00	100.00	ncbi	NG_049337.1	subclass B1 metallo-beta-lactamase NDM-5	CARBAPENEM
+genome/GCF_002165095.2.fna	NZ_CP032890.1	52106	53320	+	floR	1-1215/1215	===============	0/0	100.00	99.83	ncbi	NG_047869.1	chloramphenicol/florfenicol efflux MFS transporter FloR	CHLORAMPHENICOL;FLORFENICOL
+genome/GCF_002165095.2.fna	NZ_CP032890.1	53920	55119	-	tet(A)	1-1200/1200	===============	0/0	100.00	99.92	ncbi	NG_048153.1	tetracycline efflux MFS transporter Tet(A)	TETRACYCLINE
+genome/GCF_002165095.2.fna	NZ_CP032890.1	56455	57291	-	aph(6)-Id	1-837/837	===============	0/0	100.00	100.00	ncbi	NG_047464.1	aminoglycoside O-phosphotransferase APH(6)-Id	STREPTOMYCIN
+genome/GCF_002165095.2.fna	NZ_CP032890.1	57291	58093	-	aph(3'')-Ib	2-804/804	===============	0/0	99.88	99.88	ncbi	NG_047413.1	aminoglycoside O-phosphotransferase APH(3'')-Ib	STREPTOMYCIN
+genome/GCF_002165095.2.fna	NZ_CP032890.1	58155	58970	-	sul2	1-816/816	===============	0/0	100.00	100.00	ncbi	NG_051852.1	sulfonamide-resistant dihydropteroate synthase Sul2	SULFONAMIDE
+genome/GCF_002165095.2.fna	NZ_CP032890.1	61556	61972	+	fosA3	1-417/417	===============	0/0	100.00	100.00	ncbi	NG_050407.1	fosfomycin resistance glutathione transferase FosA3	FOSFOMYCIN
+genome/GCF_002165095.2.fna	NZ_CP032892.1	999471	1000331	+	blaTEM-1	1-861/861	===============	0/0	100.00	100.00	ncbi	NG_050145.1	broad-spectrum class A beta-lactamase TEM-1	BETA-LACTAM
+genome/GCF_002165095.2.fna	NZ_CP032892.1	2554094	2555719	-	mcr-1.1	1-1626/1626	===============	0/0	100.00	100.00	ncbi	NG_050417.1	phosphoethanolamine--lipid A transferase MCR-1.1	COLISTIN
+genome/GCF_002165095.2.fna	NZ_CP032892.1	4375826	4376959	+	blaEC-18	1-1134/1134	===============	0/0	100.00	99.91	ncbi	NG_049083.1	extended-spectrum class C beta-lactamase EC-18	CEPHALOSPORIN

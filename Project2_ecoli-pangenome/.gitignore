@@ -1,0 +1,21 @@
+# Snakemake / logs
+.snakemake/
+logs/
+# raw inputs (re-download with the download_genome rule)
+data/
+# large intermediates
+results/prokka/
+results/panaroo/*
+!results/panaroo/gene_presence_absence.Rtab
+!results/panaroo/summary_statistics.txt
+results/tree/*
+!results/tree/core_tree.treefile
+!results/tree/core_tree.contree
+!results/tree/core_tree.iqtree
+*.aln
+*.gml
+*.gz
+*.mldist
+# misc
+__pycache__/
+.DS_Store

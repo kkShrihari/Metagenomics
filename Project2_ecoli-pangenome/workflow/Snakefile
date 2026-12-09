@@ -1,0 +1,201 @@
+"""Proj2: open pangenome of 30 Escherichia coli genomes.
+
+Run (from the project root):
+    snakemake -n                                   # dry run
+    snakemake --use-conda --cores 4                # full run
+    snakemake --use-conda --cores 4 figures/tree_accessory_heatmap.png
+Each tool runs in its own conda env (workflow/envs/*.yaml).
+"""
+configfile: "config/config.yaml"
+
+IDS = [l.strip() for l in open(config["accessions"]) if l.strip()]
+GEN = config["genome_dir"]
+T = config["threads"]
+
+rule all:
+    input:
+        "figures/pangenome_composition_accumulation.png",
+        "figures/tree_accessory_heatmap.png",
+        "results/ani/ani_check.txt",
+        "results/typing/amr_summary.tsv",
+        "results/typing/virulence.tsv",
+        "results/typing/phylogroups.tsv",
+        "results/summary/key_numbers.tsv",
+        "results/summary/extra_numbers.tsv",
+
+# ---------- 0. genomes (skipped when the .fna files already exist) ----------
+rule download_genome:
+    output: GEN + "/{acc}.fna"
+    conda: "envs/ncbi.yaml"
+    log: "logs/download_{acc}.log"
+    shell:
+        """
+        tmp=$(mktemp -d)
+        datasets download genome accession {wildcards.acc} --include genome --filename $tmp/g.zip > {log} 2>&1
+        unzip -q -o $tmp/g.zip -d $tmp
+        cat $tmp/ncbi_dataset/data/{wildcards.acc}/*.fna > {output}
+        rm -rf $tmp
+        """
+
+# ---------- 1. species check ----------
+rule skani:
+    input: expand(GEN + "/{acc}.fna", acc=IDS)
+    output: "results/ani/ani_edges.tsv"
+    conda: "envs/skani.yaml"
+    threads: T
+    log: "logs/skani.log"
+    shell: "skani triangle -E -t {threads} {input} > {output} 2> {log}"
+
+rule ani_check:
+    input: "results/ani/ani_edges.tsv"
+    output: "results/ani/ani_check.txt"
+    params: cutoff=config["ani_min_same_species"]
+    run:
+        import pandas as pd
+        d = pd.read_csv(input[0], sep="\t")
+        lo = d["ANI"].min()
+        verdict = "PASS: all genomes are one species" if lo >= params.cutoff else "FAIL: drop genomes below cutoff"
+        open(output[0], "w").write(f"pairs\t{len(d)}\nmin_ANI\t{lo}\ncutoff\t{params.cutoff}\n{verdict}\n")
+        assert lo >= params.cutoff, "ANI below species cutoff, inspect results/ani/ani_edges.tsv"
+
+# ---------- 2. annotation ----------
+rule prokka:
+    input: GEN + "/{acc}.fna"
+    output: gff="results/prokka/{acc}/{acc}.gff"
+    conda: "envs/prokka.yaml"
+    threads: config["prokka_threads"]
+    log: "logs/prokka_{acc}.log"
+    shell:
+        "prokka --outdir results/prokka/{wildcards.acc} --prefix {wildcards.acc} "
+        "--cpus {threads} --force {input} > {log} 2>&1"
+
+# ---------- 3. pangenome + core alignment ----------
+rule panaroo:
+    input: expand("results/prokka/{acc}/{acc}.gff", acc=IDS)
+    output:
+        rtab="results/panaroo/gene_presence_absence.Rtab",
+        stats="results/panaroo/summary_statistics.txt",
+        aln="results/panaroo/core_gene_alignment.aln"
+    conda: "envs/panaroo.yaml"
+    threads: T
+    params:
+        mode=config["panaroo"]["clean_mode"],
+        thr=config["panaroo"]["core_threshold"],
+        aligner=config["panaroo"]["aligner"]
+    log: "logs/panaroo.log"
+    shell:
+        "panaroo -i {input} -o results/panaroo --clean-mode {params.mode} "
+        "-a core --aligner {params.aligner} --core_threshold {params.thr} -t {threads} > {log} 2>&1"
+
+# ---------- 4. phylogeny ----------
+rule iqtree:
+    input: "results/panaroo/core_gene_alignment.aln"
+    output: tree="results/tree/core_tree.treefile", cons="results/tree/core_tree.contree"
+    conda: "envs/iqtree.yaml"
+    threads: T
+    params: m=config["iqtree"]["model"], b=config["iqtree"]["bootstrap"], mem=config["iqtree"]["mem"]
+    log: "logs/iqtree.log"
+    shell:
+        "iqtree3 -s {input} -m {params.m} -B {params.b} -T {threads} --mem {params.mem} "
+        "--prefix results/tree/core_tree > {log} 2>&1"
+
+# ---------- 5. typing, resistance, virulence ----------
+rule mlst:
+    input: expand(GEN + "/{acc}.fna", acc=IDS)
+    output: "results/typing/mlst.tsv"
+    conda: "envs/typing.yaml"
+    params: s=config["mlst_scheme"]
+    log: "logs/mlst.log"
+    shell: "mlst --scheme {params.s} {input} > {output} 2> {log}"
+
+rule abricate:
+    input: expand(GEN + "/{acc}.fna", acc=IDS)
+    output: amr="results/typing/amr.tsv", vf="results/typing/virulence.tsv", summ="results/typing/amr_summary.tsv"
+    conda: "envs/typing.yaml"
+    log: "logs/abricate.log"
+    shell:
+        """
+        abricate --setupdb > {log} 2>&1
+        abricate --db ncbi {input} > {output.amr} 2>> {log}
+        abricate --db vfdb {input} > {output.vf} 2>> {log}
+        abricate --summary {output.amr} > {output.summ} 2>> {log}
+        """
+
+rule phylogroups:
+    input: expand(GEN + "/{acc}.fna", acc=IDS)
+    output: "results/typing/phylogroups.tsv"
+    conda: "envs/typing.yaml"
+    shell:
+        """
+        for f in {input}; do
+          printf "%s\\t%s\\n" "$(basename $f .fna)" "$(ezclermont $f 2>/dev/null | tr '\\n' ' ')"
+        done > {output}
+        """
+
+# ---------- 6. figures ----------
+rule figures:
+    input:
+        rtab="results/panaroo/gene_presence_absence.Rtab",
+        tree="results/tree/core_tree.treefile",
+        mlst="results/typing/mlst.tsv"
+    output:
+        "figures/pangenome_composition_accumulation.png",
+        "figures/pangenome_composition_accumulation.pdf",
+        "figures/tree_accessory_heatmap.png",
+        "figures/tree_accessory_heatmap.pdf"
+    conda: "envs/plot.yaml"
+    log: "logs/figures.log"
+    shell:
+        "python workflow/scripts/pangenome_figures.py --rtab {input.rtab} --tree {input.tree} "
+        "--mlst {input.mlst} --outdir figures > {log} 2>&1"
+
+# ---------- 7. numbers for README / answer sheet ----------
+rule summary:
+    input:
+        rtab="results/panaroo/gene_presence_absence.Rtab",
+        ani="results/ani/ani_edges.tsv",
+        mlst="results/typing/mlst.tsv",
+        phylo="results/typing/phylogroups.tsv",
+        amr="results/typing/amr.tsv",
+        vf="results/typing/virulence.tsv",
+        iq="results/tree/core_tree.iqtree"
+    output:
+        "results/summary/key_numbers.tsv",
+        "results/summary/genome_table.tsv",
+        "results/summary/amr_by_class.tsv",
+        "results/summary/accumulation_curve.tsv"
+    conda: "envs/plot.yaml"
+    log: "logs/summary.log"
+    shell:
+        "python workflow/scripts/summarize.py --rtab {input.rtab} --ani {input.ani} --mlst {input.mlst} "
+        "--phylo {input.phylo} --amr {input.amr} --vf {input.vf} --iqtree {input.iq} "
+        "--outdir results/summary > {log} 2>&1"
+
+# ---------- 7b. extra figures and tables ----------
+rule extra_figures:
+    input:
+        rtab="results/panaroo/gene_presence_absence.Rtab",
+        ani="results/ani/ani_edges.tsv",
+        tree="results/tree/core_tree.treefile",
+        genomes="results/summary/genome_table.tsv",
+        amr="results/typing/amr.tsv",
+        vf="results/typing/virulence.tsv",
+        iq="results/tree/core_tree.iqtree"
+    output:
+        expand("figures/{f}.png", f=["ani_overview", "gene_frequency_spectrum", "heaps_law_fit", "gene_content_vs_phylogeny",
+                                     "tree_phylogroups", "amr_overview", "virulence_and_genome_size", "typing_overview"]),
+        "results/summary/extra_numbers.tsv", "results/summary/accumulation_table.tsv", "results/summary/heaps_fit.tsv",
+        "results/summary/st_table.tsv", "results/summary/phylogroup_summary.tsv", "results/summary/amr_gene_table.tsv",
+        "results/summary/ani_lowest_pairs.tsv", "results/summary/gene_content_per_genome.tsv"
+    conda: "envs/plot.yaml"
+    log: "logs/extra_figures.log"
+    shell:
+        "python workflow/scripts/extra_figures.py --rtab {input.rtab} --ani {input.ani} --tree {input.tree} "
+        "--genomes {input.genomes} --amr {input.amr} --vf {input.vf} --iqtree {input.iq} > {log} 2>&1"
+
+# ---------- optional: free disk space (not part of "all"; run:  snakemake clean --cores 1) ----------
+rule clean:
+    """Remove large regenerable intermediates (genomes, Prokka output, alignments) and Snakemake bookkeeping."""
+    shell:
+        "rm -rf data/genomes results/prokka results/panaroo/aligned_gene_sequences results/panaroo/*.aln "
+        "results/panaroo/*.gml results/tree/*.mldist results/tree/*.gz logs .snakemake"
