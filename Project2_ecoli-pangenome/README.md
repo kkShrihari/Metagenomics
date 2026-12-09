@@ -51,12 +51,12 @@ A reproducible Snakemake workflow and analysis of 30 public *E. coli* RefSeq ass
       typing/      mlst, phylogroups, abricate tables
       summary/     key_numbers.tsv, genome_table.tsv, ...   (numbers used in the PDFs)
     figures/       final figures (PDF + PNG)
-    report/        final results report (PDF)
+    report/        results report and task description (PDF)
 
 ## Reproduce (anyone, one command)
 
-    git clone https://github.com/kkShrihari/ecoli-pangenome.git
-    cd ecoli-pangenome
+    git clone https://github.com/kkShrihari/Metagenomics.git
+    cd Metagenomics/Project2_ecoli-pangenome
     bash run_pipeline.sh 4          # 4 cores; add "-n" after the number for a dry run
 
 `run_pipeline.sh` creates a conda environment with Snakemake (`environment.yml`) and runs `snakemake --use-conda`. Snakemake downloads the 30 genomes listed in `config/accessions.txt` (NCBI `datasets`), builds one conda environment per tool (`workflow/envs/`) and runs every step. Needs conda or mamba ([Miniforge](https://github.com/conda-forge/miniforge)), internet access, roughly 3 GB for the results plus the conda environments, and many hours (Prokka, Panaroo and IQ-TREE dominate). Without the script: `snakemake --use-conda --cores 4` from the repository root.
@@ -74,7 +74,8 @@ Versions seen in the logs: Prokka 1.15.6, mlst 2.35.0, IQ-TREE 3.1.4, CD-HIT 4.8
 
 ## Reproducibility status
 
-* The ANI check, figures, summary tables and PDFs were run from this layout, and a Snakemake dry run resolves the full workflow with the existing results treated as up to date.
+* The figures, summary tables and the PDF report were generated from this layout with the scripts in `workflow/scripts/`. On a fresh clone, `snakemake -n` resolves the full workflow (71 jobs: 30 downloads, 30 Prokka runs, and the remaining steps).
+* The report PDF is built separately from the summary tables (it is not a Snakemake rule); the task description is in `report/Ecoli_pangenome_tasks.pdf`.
 * The tool rules (skani, Prokka, Panaroo, IQ-TREE, mlst, abricate, phylogroups, download) reproduce the commands used for these results, with flags reconstructed from the logs. They have not been rerun inside Snakemake.
 
 ## Limitations

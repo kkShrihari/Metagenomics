@@ -1,4 +1,4 @@
-"""Proj2: open pangenome of 30 Escherichia coli genomes.
+"""Open pangenome of 30 Escherichia coli genomes (workflow: download -> ANI -> annotation -> pangenome -> phylogeny -> typing -> figures).
 
 Run (from the project root):
     snakemake -n                                   # dry run
@@ -17,6 +17,7 @@ rule all:
         "figures/pangenome_composition_accumulation.png",
         "figures/tree_accessory_heatmap.png",
         "results/ani/ani_check.txt",
+        "results/tree/core_tree.treefile",
         "results/typing/amr_summary.tsv",
         "results/typing/virulence.tsv",
         "results/typing/phylogroups.tsv",
@@ -61,7 +62,9 @@ rule ani_check:
 # ---------- 2. annotation ----------
 rule prokka:
     input: GEN + "/{acc}.fna"
-    output: gff="results/prokka/{acc}/{acc}.gff"
+    output:
+        gff="results/prokka/{acc}/{acc}.gff",
+        txt="results/prokka/{acc}/{acc}.txt"
     conda: "envs/prokka.yaml"
     threads: config["prokka_threads"]
     log: "logs/prokka_{acc}.log"
@@ -90,7 +93,10 @@ rule panaroo:
 # ---------- 4. phylogeny ----------
 rule iqtree:
     input: "results/panaroo/core_gene_alignment.aln"
-    output: tree="results/tree/core_tree.treefile", cons="results/tree/core_tree.contree"
+    output:
+        tree="results/tree/core_tree.treefile",
+        cons="results/tree/core_tree.contree",
+        iq="results/tree/core_tree.iqtree"
     conda: "envs/iqtree.yaml"
     threads: T
     params: m=config["iqtree"]["model"], b=config["iqtree"]["bootstrap"], mem=config["iqtree"]["mem"]
@@ -149,7 +155,7 @@ rule figures:
         "python workflow/scripts/pangenome_figures.py --rtab {input.rtab} --tree {input.tree} "
         "--mlst {input.mlst} --outdir figures > {log} 2>&1"
 
-# ---------- 7. numbers for README / answer sheet ----------
+# ---------- 7. summary tables ----------
 rule summary:
     input:
         rtab="results/panaroo/gene_presence_absence.Rtab",
@@ -158,7 +164,8 @@ rule summary:
         phylo="results/typing/phylogroups.tsv",
         amr="results/typing/amr.tsv",
         vf="results/typing/virulence.tsv",
-        iq="results/tree/core_tree.iqtree"
+        iq="results/tree/core_tree.iqtree",
+        prokka=expand("results/prokka/{acc}/{acc}.txt", acc=IDS)
     output:
         "results/summary/key_numbers.tsv",
         "results/summary/genome_table.tsv",

@@ -6,7 +6,7 @@ from matplotlib.patches import Patch
 from Bio import Phylo
 
 import argparse
-ap = argparse.ArgumentParser(description="Pangenome figures for Proj2")
+ap = argparse.ArgumentParser(description="Pangenome composition, accumulation curves and tree figure")
 ap.add_argument("--rtab", default="results/panaroo/gene_presence_absence.Rtab")
 ap.add_argument("--tree", default="results/tree/core_tree.treefile")
 ap.add_argument("--mlst", default="results/typing/mlst.tsv")

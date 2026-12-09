@@ -1,4 +1,4 @@
-# Proj2: open pangenome of 30 E. coli genomes
+# Workflow settings: open pangenome of 30 E. coli genomes
 accessions: config/accessions.txt      # one RefSeq assembly accession per line (GCF_...)
 genome_dir: data/genomes               # <accession>.fna
 threads: 4
